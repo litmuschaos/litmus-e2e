@@ -6939,12 +6939,18 @@
    }
   },
   {
-   "durationSec": 4016,
+   "durationSec": 4414,
    "id": "2026-11-29",
    "results": {
+    "bdd/aws/job:AWS_EBS_Loss": "s",
+    "bdd/aws/job:AWS_EC2_Test": "e",
     "bdd/azure/job:Azure_VM_Disk_Loss": "e",
     "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss experiment Should check for the azure disk loss in serial": "f",
     "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel": "f",
+    "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in parallel": "f",
+    "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in serial mode": "f",
+    "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in parallel": "f",
+    "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in serial mode": "f",
     "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel": "f",
     "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial": "f",
     "bdd/gcp/job:GCP_VM_Disk_Loss": "s",
@@ -6979,12 +6985,12 @@
       "total": 0
      },
      "optionalCounts": {
-      "error": 4,
-      "failed": 6,
+      "error": 5,
+      "failed": 10,
       "passRate": 0.0,
       "passed": 0,
-      "skipped": 3,
-      "total": 13
+      "skipped": 4,
+      "total": 19
      },
      "status": "incomplete"
     },
@@ -7011,16 +7017,16 @@
    "workflows": {
     "aws": {
      "counts": {
-      "error": 0,
-      "failed": 0,
+      "error": 1,
+      "failed": 4,
       "passed": 0,
-      "skipped": 0
+      "skipped": 1
      },
-     "durationSec": null,
-     "failureKind": null,
+     "durationSec": 543,
+     "failureKind": "tests",
      "runId": 46318691530,
      "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46318691530",
-     "status": "in_progress"
+     "status": "failed"
     },
     "azure": {
      "counts": {
@@ -7129,7 +7135,7 @@
    }
   }
  ],
- "generatedAt": "2026-11-29T22:39:44Z",
+ "generatedAt": "2026-11-29T22:45:15Z",
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1
 }
