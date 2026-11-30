@@ -1,8 +1,8 @@
 {
  "build": {
-  "ageHours": 0.1,
-  "durationSec": 259,
-  "finishedAt": "2026-11-30T21:35:56Z",
+  "ageHours": 1.0,
+  "durationSec": 3598,
+  "finishedAt": "2026-11-30T22:31:35Z",
   "id": "2026-11-30",
   "sha": "4bda9f31e2a232a0cd455f0407edd600ef1539cf",
   "stale": false,
@@ -19,12 +19,12 @@
      "total": 0
     },
     "optionalCounts": {
-     "error": 0,
+     "error": 2,
      "failed": 0,
-     "passRate": null,
+     "passRate": 0.0,
      "passed": 0,
-     "skipped": 0,
-     "total": 0
+     "skipped": 2,
+     "total": 4
     },
     "status": "incomplete"
    },
@@ -247,25 +247,63 @@
    {
     "category": "m-agent",
     "counts": {
-     "error": 0,
+     "error": 2,
      "failed": 0,
      "passed": 0,
-     "skipped": 0
+     "skipped": 2
     },
-    "durationSec": null,
-    "failureKind": null,
+    "durationSec": 34,
+    "failureKind": "infrastructure",
     "id": "m-agent",
-    "jobs": [],
+    "jobs": [
+     {
+      "conclusion": "failure",
+      "durationSec": 13,
+      "failedSteps": [
+       "Create a GCP VM Instance to Setup m-agent and Target Resources",
+       "Get Agent Endpoint and Auth Token"
+      ],
+      "firstFailedStep": "Create a GCP VM Instance to Setup m-agent and Target Resources",
+      "name": "Setup_m-agent",
+      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200/job/142233636315"
+     },
+     {
+      "conclusion": "failure",
+      "durationSec": 14,
+      "failedSteps": [
+       "Delete GCP VM Instance"
+      ],
+      "firstFailedStep": "Delete GCP VM Instance",
+      "name": "Delete_VM",
+      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200/job/142233783600"
+     },
+     {
+      "conclusion": "skipped",
+      "durationSec": -1,
+      "failedSteps": [],
+      "firstFailedStep": null,
+      "name": "Process_Kill_Parallel_Test",
+      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200/job/142233786094"
+     },
+     {
+      "conclusion": "skipped",
+      "durationSec": -1,
+      "failedSteps": [],
+      "firstFailedStep": null,
+      "name": "Process_Kill_Serial_Test",
+      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200/job/142233786569"
+     }
+    ],
     "name": "m-agent",
     "note": "Needs GCP credentials",
     "required": false,
-    "resultsSource": "none",
-    "runId": null,
-    "runUrl": null,
-    "startedAt": null,
-    "status": "not_run",
+    "resultsSource": "jobs",
+    "runId": 46527871200,
+    "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200",
+    "startedAt": "2026-11-30T22:31:01Z",
+    "status": "failed",
     "suite": "bdd",
-    "trigger": null
+    "trigger": "schedule"
    }
   ]
  },
@@ -952,19 +990,52 @@
    "with-appinfo"
   ]
  },
- "generatedAt": "2026-11-30T21:36:05Z",
+ "generatedAt": "2026-11-30T22:31:44Z",
  "metrics": {
   "buildsConsidered": 36,
   "durationChange": {
-   "latestSec": 259,
-   "percent": -94.1,
+   "latestSec": 3598,
+   "percent": -18.5,
    "previousSec": 4414
   },
   "flakyTests": [],
-  "longestTests": [],
+  "longestTests": [
+   {
+    "durationSec": 14,
+    "id": "bdd/m-agent/job:Delete_VM",
+    "name": "job: Delete_VM",
+    "suite": "bdd"
+   },
+   {
+    "durationSec": 13,
+    "id": "bdd/m-agent/job:Setup_m-agent",
+    "name": "job: Setup_m-agent",
+    "suite": "bdd"
+   },
+   {
+    "durationSec": -1,
+    "id": "bdd/m-agent/job:Process_Kill_Parallel_Test",
+    "name": "job: Process_Kill_Parallel_Test",
+    "suite": "bdd"
+   },
+   {
+    "durationSec": -1,
+    "id": "bdd/m-agent/job:Process_Kill_Serial_Test",
+    "name": "job: Process_Kill_Serial_Test",
+    "suite": "bdd"
+   }
+  ],
   "newlyFailing": [],
   "recovered": [],
   "recurringFailures": [
+   {
+    "consecutiveBuilds": 14,
+    "id": "bdd/m-agent/job:Delete_VM"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "bdd/m-agent/job:Setup_m-agent"
+   },
    {
     "consecutiveBuilds": 14,
     "id": "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test"
@@ -1052,14 +1123,6 @@
    {
     "consecutiveBuilds": 13,
     "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "bdd/m-agent/job:Delete_VM"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "bdd/m-agent/job:Setup_m-agent"
    }
   ]
  },
@@ -1205,6 +1268,62 @@
    "suite": "frontend",
    "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46517658671",
    "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 13,
+   "group": "m-agent",
+   "id": "bdd/m-agent/job:Setup_m-agent",
+   "job": "Setup_m-agent",
+   "kind": "job",
+   "message": "Job failed at step 'Create a GCP VM Instance to Setup m-agent and Target Resources'",
+   "name": "job: Setup_m-agent",
+   "source": "job",
+   "status": "error",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200/job/142233636315",
+   "workflow": "m-agent"
+  },
+  {
+   "durationSec": 14,
+   "group": "m-agent",
+   "id": "bdd/m-agent/job:Delete_VM",
+   "job": "Delete_VM",
+   "kind": "job",
+   "message": "Job failed at step 'Delete GCP VM Instance'",
+   "name": "job: Delete_VM",
+   "source": "job",
+   "status": "error",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200/job/142233783600",
+   "workflow": "m-agent"
+  },
+  {
+   "durationSec": -1,
+   "group": "m-agent",
+   "id": "bdd/m-agent/job:Process_Kill_Parallel_Test",
+   "job": "Process_Kill_Parallel_Test",
+   "kind": "job",
+   "message": "Job skipped, its tests did not run",
+   "name": "job: Process_Kill_Parallel_Test",
+   "source": "job",
+   "status": "skipped",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200/job/142233786094",
+   "workflow": "m-agent"
+  },
+  {
+   "durationSec": -1,
+   "group": "m-agent",
+   "id": "bdd/m-agent/job:Process_Kill_Serial_Test",
+   "job": "Process_Kill_Serial_Test",
+   "kind": "job",
+   "message": "Job skipped, its tests did not run",
+   "name": "job: Process_Kill_Serial_Test",
+   "source": "job",
+   "status": "skipped",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/46527871200/job/142233786569",
+   "workflow": "m-agent"
   }
  ]
 }
