@@ -1,6 +1,6 @@
 {
  "build": {
-  "ageHours": 1.2,
+  "ageHours": 11.1,
   "durationSec": 4354,
   "finishedAt": "2026-12-01T22:48:07Z",
   "id": "2026-12-01",
@@ -1068,7 +1068,7 @@
    "with-appinfo"
   ]
  },
- "generatedAt": "2026-12-01T22:48:16Z",
+ "generatedAt": "2026-12-02T08:43:18Z",
  "metrics": {
   "buildsConsidered": 37,
   "durationChange": {
