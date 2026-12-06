@@ -8305,11 +8305,15 @@
    }
   },
   {
-   "durationSec": 3987,
+   "durationSec": 4033,
    "id": "2026-12-06",
    "results": {
     "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss experiment Should check for the azure disk loss in serial": "f",
     "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel": "f",
+    "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel": "f",
+    "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial": "f",
+    "bdd/gcp/job:GCP_VM_Disk_Loss": "s",
+    "bdd/gcp/job:GCP_VM_Instance_Stop": "e",
     "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial": "f",
     "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel": "f",
     "bdd/m-agent/job:Delete_VM": "e",
@@ -8340,12 +8344,12 @@
       "total": 0
      },
      "optionalCounts": {
-      "error": 2,
-      "failed": 4,
+      "error": 3,
+      "failed": 6,
       "passRate": 0.0,
       "passed": 0,
-      "skipped": 2,
-      "total": 8
+      "skipped": 3,
+      "total": 12
      },
      "status": "incomplete"
     },
@@ -8424,16 +8428,16 @@
     },
     "gcp": {
      "counts": {
-      "error": 0,
-      "failed": 0,
+      "error": 1,
+      "failed": 2,
       "passed": 0,
-      "skipped": 0
+      "skipped": 1
      },
-     "durationSec": null,
-     "failureKind": null,
+     "durationSec": 316,
+     "failureKind": "tests",
      "runId": 47710785987,
      "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987",
-     "status": "in_progress"
+     "status": "failed"
     },
     "m-agent": {
      "counts": {
@@ -8490,7 +8494,7 @@
    }
   }
  ],
- "generatedAt": "2026-12-06T22:37:46Z",
+ "generatedAt": "2026-12-06T22:38:55Z",
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1
 }

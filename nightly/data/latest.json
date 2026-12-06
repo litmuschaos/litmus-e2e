@@ -1,8 +1,8 @@
 {
  "build": {
   "ageHours": 1.1,
-  "durationSec": 3987,
-  "finishedAt": "2026-12-06T22:37:37Z",
+  "durationSec": 4033,
+  "finishedAt": "2026-12-06T22:38:23Z",
   "id": "2026-12-06",
   "sha": "4bda9f31e2a232a0cd455f0407edd600ef1539cf",
   "stale": false,
@@ -19,12 +19,12 @@
      "total": 0
     },
     "optionalCounts": {
-     "error": 2,
-     "failed": 4,
+     "error": 3,
+     "failed": 6,
      "passRate": 0.0,
      "passed": 0,
-     "skipped": 2,
-     "total": 8
+     "skipped": 3,
+     "total": 12
     },
     "status": "incomplete"
    },
@@ -241,18 +241,18 @@
    {
     "category": "gcp",
     "counts": {
-     "error": 0,
-     "failed": 0,
+     "error": 1,
+     "failed": 2,
      "passed": 0,
-     "skipped": 0
+     "skipped": 1
     },
-    "durationSec": null,
-    "failureKind": null,
+    "durationSec": 316,
+    "failureKind": "tests",
     "id": "gcp",
     "jobs": [
      {
-      "conclusion": "in_progress",
-      "durationSec": null,
+      "conclusion": "failure",
+      "durationSec": 313,
       "failedSteps": [
        "Create target GCP VM Instances",
        "Run GCP VM Instance Stop experiment in serial & parallel mode",
@@ -261,16 +261,24 @@
       "firstFailedStep": "Create target GCP VM Instances",
       "name": "GCP_VM_Instance_Stop",
       "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987/job/146275703753"
+     },
+     {
+      "conclusion": "skipped",
+      "durationSec": 0,
+      "failedSteps": [],
+      "firstFailedStep": null,
+      "name": "GCP_VM_Disk_Loss",
+      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987/job/146277406516"
      }
     ],
     "name": "GCP",
     "note": "Needs GCP credentials",
     "required": false,
-    "resultsSource": "jobs",
+    "resultsSource": "junit",
     "runId": 47710785987,
     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987",
     "startedAt": "2026-12-06T22:33:07Z",
-    "status": "in_progress",
+    "status": "failed",
     "suite": "bdd",
     "trigger": "schedule"
    },
@@ -966,6 +974,7 @@
   ],
   "executed": [
    "disk-loss",
+   "gcp-vm-instance-stop",
    "instance-stop"
   ],
   "executedPercent": 0.0,
@@ -1046,16 +1055,28 @@
    "with-appinfo"
   ]
  },
- "generatedAt": "2026-12-06T22:37:46Z",
+ "generatedAt": "2026-12-06T22:38:55Z",
  "metrics": {
   "buildsConsidered": 42,
   "durationChange": {
-   "latestSec": 3987,
-   "percent": -9.3,
+   "latestSec": 4033,
+   "percent": -8.2,
    "previousSec": 4394
   },
   "flakyTests": [],
   "longestTests": [
+   {
+    "durationSec": 313,
+    "id": "bdd/gcp/job:GCP_VM_Instance_Stop",
+    "name": "job: GCP_VM_Instance_Stop",
+    "suite": "bdd"
+   },
+   {
+    "durationSec": 100.065,
+    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel",
+    "name": "BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel",
+    "suite": "bdd"
+   },
    {
     "durationSec": 100.057,
     "id": "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel",
@@ -1066,6 +1087,12 @@
     "durationSec": 100.053,
     "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel",
     "name": "BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel",
+    "suite": "bdd"
+   },
+   {
+    "durationSec": 100.053,
+    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial",
+    "name": "BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial",
     "suite": "bdd"
    },
    {
@@ -1093,27 +1120,9 @@
     "suite": "bdd"
    },
    {
-    "durationSec": 5.466,
-    "id": "bdd/install-litmus/BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus@Azure_VM_Instance_Stop",
-    "name": "BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 5.466,
-    "id": "bdd/install-litmus/BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus@Azure_VM_Disk_Loss",
-    "name": "BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": -1,
-    "id": "bdd/m-agent/job:Process_Kill_Parallel_Test",
-    "name": "job: Process_Kill_Parallel_Test",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": -1,
-    "id": "bdd/m-agent/job:Process_Kill_Serial_Test",
-    "name": "job: Process_Kill_Serial_Test",
+    "durationSec": 11.157,
+    "id": "bdd/litmus-cleanup/BDD of litmus cleanup Check for the litmus components Should check for deletion of Litmus@GCP_VM_Instance_Stop",
+    "name": "BDD of litmus cleanup Check for the litmus components Should check for deletion of Litmus",
     "suite": "bdd"
    }
   ],
@@ -1127,6 +1136,18 @@
    {
     "consecutiveBuilds": 14,
     "id": "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "bdd/gcp/job:GCP_VM_Instance_Stop"
    },
    {
     "consecutiveBuilds": 14,
@@ -1203,18 +1224,6 @@
    {
     "consecutiveBuilds": 13,
     "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in serial mode"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "bdd/gcp/job:GCP_VM_Instance_Stop"
    }
   ]
  },
@@ -1444,6 +1453,90 @@
    "suite": "bdd",
    "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710743805",
    "workflow": "azure"
+  },
+  {
+   "durationSec": 100.065,
+   "group": "gcp-vm-instance-stop",
+   "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel",
+   "job": "GCP_VM_Instance_Stop",
+   "kind": "test",
+   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/gcp/gcp-vm-instance-stop_test.go:25\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc00000e780>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x120f9a7, 0x120fa6f, 0x122d4b6…",
+   "name": "BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel",
+   "source": "junit",
+   "status": "failed",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987",
+   "workflow": "gcp"
+  },
+  {
+   "durationSec": 100.053,
+   "group": "gcp-vm-instance-stop",
+   "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial",
+   "job": "GCP_VM_Instance_Stop",
+   "kind": "test",
+   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/gcp/gcp-vm-instance-stop_test.go:87\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc00000e630>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x120f9a7, 0x120fa6f, 0x122e411…",
+   "name": "BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial",
+   "source": "junit",
+   "status": "failed",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987",
+   "workflow": "gcp"
+  },
+  {
+   "durationSec": 5.458,
+   "group": "install-litmus",
+   "id": "bdd/install-litmus/BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus@GCP_VM_Instance_Stop",
+   "job": "GCP_VM_Instance_Stop",
+   "kind": "setup",
+   "message": "",
+   "name": "BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus",
+   "source": "junit",
+   "status": "passed",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987",
+   "workflow": "gcp"
+  },
+  {
+   "durationSec": 11.157,
+   "group": "litmus-cleanup",
+   "id": "bdd/litmus-cleanup/BDD of litmus cleanup Check for the litmus components Should check for deletion of Litmus@GCP_VM_Instance_Stop",
+   "job": "GCP_VM_Instance_Stop",
+   "kind": "setup",
+   "message": "",
+   "name": "BDD of litmus cleanup Check for the litmus components Should check for deletion of Litmus",
+   "source": "junit",
+   "status": "passed",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987",
+   "workflow": "gcp"
+  },
+  {
+   "durationSec": 313,
+   "group": "gcp",
+   "id": "bdd/gcp/job:GCP_VM_Instance_Stop",
+   "job": "GCP_VM_Instance_Stop",
+   "kind": "job",
+   "message": "Job failed at step 'Create target GCP VM Instances'",
+   "name": "job: GCP_VM_Instance_Stop",
+   "source": "job",
+   "status": "error",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987/job/146275703753",
+   "workflow": "gcp"
+  },
+  {
+   "durationSec": 0,
+   "group": "gcp",
+   "id": "bdd/gcp/job:GCP_VM_Disk_Loss",
+   "job": "GCP_VM_Disk_Loss",
+   "kind": "job",
+   "message": "Job skipped, its tests did not run",
+   "name": "job: GCP_VM_Disk_Loss",
+   "source": "job",
+   "status": "skipped",
+   "suite": "bdd",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/47710785987/job/146277406516",
+   "workflow": "gcp"
   },
   {
    "durationSec": 19,
