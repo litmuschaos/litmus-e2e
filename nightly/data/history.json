@@ -8890,9 +8890,13 @@
    }
   },
   {
-   "durationSec": 211,
+   "durationSec": 3595,
    "id": "2026-12-09",
    "results": {
+    "bdd/m-agent/job:Delete_VM": "e",
+    "bdd/m-agent/job:Process_Kill_Parallel_Test": "s",
+    "bdd/m-agent/job:Process_Kill_Serial_Test": "s",
+    "bdd/m-agent/job:Setup_m-agent": "e",
     "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test": "f",
     "frontend/REST APIs/chaosProbes/An uncaught error was detected outside of a test": "f",
     "frontend/REST APIs/chaoshub/An uncaught error was detected outside of a test": "f",
@@ -8917,12 +8921,12 @@
       "total": 0
      },
      "optionalCounts": {
-      "error": 0,
+      "error": 2,
       "failed": 0,
-      "passRate": null,
+      "passRate": 0.0,
       "passed": 0,
-      "skipped": 0,
-      "total": 0
+      "skipped": 2,
+      "total": 4
      },
      "status": "incomplete"
     },
@@ -9014,16 +9018,16 @@
     },
     "m-agent": {
      "counts": {
-      "error": 0,
+      "error": 2,
       "failed": 0,
       "passed": 0,
-      "skipped": 0
+      "skipped": 2
      },
-     "durationSec": null,
-     "failureKind": null,
-     "runId": null,
-     "runUrl": null,
-     "status": "not_run"
+     "durationSec": 35,
+     "failureKind": "infrastructure",
+     "runId": 48421101868,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/48421101868",
+     "status": "failed"
     },
     "node-level": {
      "counts": {
@@ -9067,7 +9071,7 @@
    }
   }
  ],
- "generatedAt": "2026-12-09T21:35:38Z",
+ "generatedAt": "2026-12-09T22:32:03Z",
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1
 }
