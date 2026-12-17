@@ -10450,9 +10450,13 @@
    }
   },
   {
-   "durationSec": 3604,
+   "durationSec": 3957,
    "id": "2026-12-17",
    "results": {
+    "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss experiment Should check for the azure disk loss in serial": "f",
+    "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel": "f",
+    "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial": "f",
+    "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel": "f",
     "bdd/m-agent/job:Delete_VM": "e",
     "bdd/m-agent/job:Process_Kill_Parallel_Test": "s",
     "bdd/m-agent/job:Process_Kill_Serial_Test": "s",
@@ -10482,11 +10486,11 @@
      },
      "optionalCounts": {
       "error": 2,
-      "failed": 0,
+      "failed": 4,
       "passRate": 0.0,
       "passed": 0,
       "skipped": 2,
-      "total": 4
+      "total": 8
      },
      "status": "incomplete"
     },
@@ -10520,22 +10524,22 @@
      },
      "durationSec": null,
      "failureKind": null,
-     "runId": null,
-     "runUrl": null,
-     "status": "not_run"
+     "runId": 50174337491,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/50174337491",
+     "status": "in_progress"
     },
     "azure": {
      "counts": {
       "error": 0,
-      "failed": 0,
+      "failed": 4,
       "passed": 0,
       "skipped": 0
      },
-     "durationSec": null,
-     "failureKind": null,
-     "runId": null,
-     "runUrl": null,
-     "status": "not_run"
+     "durationSec": 290,
+     "failureKind": "tests",
+     "runId": 50173825430,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/50173825430",
+     "status": "failed"
     },
     "chaoscenter": {
      "counts": {
@@ -10572,9 +10576,9 @@
      },
      "durationSec": null,
      "failureKind": null,
-     "runId": null,
-     "runUrl": null,
-     "status": "not_run"
+     "runId": 50173833727,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/50173833727",
+     "status": "in_progress"
     },
     "m-agent": {
      "counts": {
@@ -10631,7 +10635,7 @@
    }
   }
  ],
- "generatedAt": "2026-12-17T22:31:34Z",
+ "generatedAt": "2026-12-17T22:37:27Z",
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1
 }
