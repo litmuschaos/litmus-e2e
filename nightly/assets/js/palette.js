@@ -1,6 +1,6 @@
 // Command palette: Ctrl/Cmd+K jumps to a page, a build, an experiment or a run.
-import { h, icon } from './dom.js?v=4bda9f31e2';
-import * as D from './data.js?v=4bda9f31e2';
+import { h, icon } from './dom.js?v=b1160075a1';
+import * as D from './data.js?v=b1160075a1';
 
 let el = null, prevFocus = null;
 

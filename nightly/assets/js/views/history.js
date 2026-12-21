@@ -1,7 +1,7 @@
-import { h, icon, showTip, hideTip, announce } from '../dom.js?v=4bda9f31e2';
-import * as D from '../data.js?v=4bda9f31e2';
-import { strip, letterText, letterTone } from '../charts.js?v=4bda9f31e2';
-import { pageHead, buildDot, buildGap } from './common.js?v=4bda9f31e2';
+import { h, icon, showTip, hideTip, announce } from '../dom.js?v=b1160075a1';
+import * as D from '../data.js?v=b1160075a1';
+import { strip, letterText, letterTone } from '../charts.js?v=b1160075a1';
+import { pageHead, buildDot, buildGap } from './common.js?v=b1160075a1';
 
 const WINDOWS = [['7', 'Last 7'], ['14', 'Last 14'], ['30', 'Last 30'], ['all', 'All']];
 
