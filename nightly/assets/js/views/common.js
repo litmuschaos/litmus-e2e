@@ -1,6 +1,6 @@
-import { h, icon, badge, statusLabel } from '../dom.js?v=b1160075a1';
-import { buildInfo, buildOf, describeId, shortName, fmtAgo, fmtDate, versionOf, groupOfId } from '../data.js?v=b1160075a1';
-import { magnetic } from '../motion.js?v=b1160075a1';
+import { h, icon, badge, statusLabel } from '../dom.js?v=173c207775';
+import { buildInfo, buildOf, describeId, shortName, fmtAgo, fmtDate, versionOf, groupOfId } from '../data.js?v=173c207775';
+import { magnetic } from '../motion.js?v=173c207775';
 
 export function skeleton() {
   return h('div', { class: 'stack', 'aria-busy': 'true', 'aria-label': 'Loading the results' },

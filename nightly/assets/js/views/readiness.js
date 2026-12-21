@@ -1,8 +1,8 @@
-import { h, icon, badge } from '../dom.js?v=b1160075a1';
-import * as D from '../data.js?v=b1160075a1';
-import { ring, trendChart, srTable, tone } from '../charts.js?v=b1160075a1';
-import { countUp, tilt } from '../motion.js?v=b1160075a1';
-import { pageHead, buildDot, runMeta, idLink, expLink, testTitle } from './common.js?v=b1160075a1';
+import { h, icon, badge } from '../dom.js?v=173c207775';
+import * as D from '../data.js?v=173c207775';
+import { ring, trendChart, srTable, tone } from '../charts.js?v=173c207775';
+import { countUp, tilt } from '../motion.js?v=173c207775';
+import { pageHead, buildDot, runMeta, idLink, expLink, testTitle } from './common.js?v=173c207775';
 
 function stage(b, ctx) {
   const info = D.buildInfo(b.key);

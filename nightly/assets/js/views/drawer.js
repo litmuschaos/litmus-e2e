@@ -1,7 +1,7 @@
-import { h, icon, badge, link, statusLabel } from '../dom.js?v=b1160075a1';
-import * as D from '../data.js?v=b1160075a1';
-import { strip } from '../charts.js?v=b1160075a1';
-import { buildDot } from './common.js?v=b1160075a1';
+import { h, icon, badge, link, statusLabel } from '../dom.js?v=173c207775';
+import * as D from '../data.js?v=173c207775';
+import { strip } from '../charts.js?v=173c207775';
+import { buildDot } from './common.js?v=173c207775';
 
 let open = null; // { el, back, opener }
 
