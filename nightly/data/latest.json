@@ -1,12 +1,12 @@
 {
  "build": {
-  "ageHours": 11.1,
-  "durationSec": 4420,
-  "finishedAt": "2026-12-22T22:44:57Z",
-  "id": "2026-12-22",
+  "ageHours": 0.1,
+  "durationSec": 211,
+  "finishedAt": "2026-12-23T21:34:57Z",
+  "id": "2026-12-23",
   "sha": "173c207775adbca059d647aa32e74312d7b211e5",
   "stale": false,
-  "startedAt": "2026-12-22T21:31:17Z",
+  "startedAt": "2026-12-23T21:31:26Z",
   "status": "failed",
   "suites": {
    "bdd": {
@@ -19,12 +19,12 @@
      "total": 0
     },
     "optionalCounts": {
-     "error": 4,
-     "failed": 10,
-     "passRate": 0.0,
+     "error": 0,
+     "failed": 0,
+     "passRate": null,
      "passed": 0,
-     "skipped": 4,
-     "total": 18
+     "skipped": 0,
+     "total": 0
     },
     "status": "incomplete"
    },
@@ -126,28 +126,28 @@
      "passed": 0,
      "skipped": 0
     },
-    "durationSec": 248,
+    "durationSec": 211,
     "failureKind": "tests",
     "id": "chaoscenter",
     "jobs": [
      {
       "conclusion": "failure",
-      "durationSec": 241,
+      "durationSec": 202,
       "failedSteps": [
        "Cypress run with env"
       ],
       "firstFailedStep": "Cypress run with env",
       "name": "frontend / run-litmus",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269/job/158054610801"
+      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514/job/158964391233"
      }
     ],
     "name": "ChaosCenter",
     "note": null,
     "required": true,
     "resultsSource": "junit",
-    "runId": 51175070269,
-    "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
-    "startedAt": "2026-12-22T21:31:17Z",
+    "runId": 51442841514,
+    "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
+    "startedAt": "2026-12-23T21:31:26Z",
     "status": "failed",
     "suite": "frontend",
     "trigger": "schedule"
@@ -155,143 +155,71 @@
    {
     "category": "aws",
     "counts": {
-     "error": 1,
-     "failed": 4,
+     "error": 0,
+     "failed": 0,
      "passed": 0,
-     "skipped": 1
+     "skipped": 0
     },
-    "durationSec": 546,
-    "failureKind": "tests",
+    "durationSec": null,
+    "failureKind": null,
     "id": "aws",
-    "jobs": [
-     {
-      "conclusion": "failure",
-      "durationSec": 539,
-      "failedSteps": [
-       "Configure AWS Credentials",
-       "Creating target EC2 instances",
-       "Get the target instance name",
-       "Run EC2 Terminate By ID experiment in serial & parallel mode",
-       "Run EC2 Terminate By Tag experiment in serial & parallel mode",
-       "Terminate target EC2 instances"
-      ],
-      "firstFailedStep": "Configure AWS Credentials",
-      "name": "AWS_EC2_Test",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643/job/158099403831"
-     },
-     {
-      "conclusion": "skipped",
-      "durationSec": 0,
-      "failedSteps": [],
-      "firstFailedStep": null,
-      "name": "AWS_EBS_Loss",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643/job/158105378808"
-     }
-    ],
+    "jobs": [],
     "name": "AWS",
     "note": "Needs AWS credentials",
     "required": false,
-    "resultsSource": "junit",
-    "runId": 51187987643,
-    "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643",
-    "startedAt": "2026-12-22T22:35:51Z",
-    "status": "failed",
+    "resultsSource": "none",
+    "runId": null,
+    "runUrl": null,
+    "startedAt": null,
+    "status": "not_run",
     "suite": "bdd",
-    "trigger": "schedule"
+    "trigger": null
    },
    {
     "category": "azure",
     "counts": {
      "error": 0,
-     "failed": 4,
+     "failed": 0,
      "passed": 0,
      "skipped": 0
     },
-    "durationSec": 302,
-    "failureKind": "tests",
+    "durationSec": null,
+    "failureKind": null,
     "id": "azure",
-    "jobs": [
-     {
-      "conclusion": "failure",
-      "durationSec": 295,
-      "failedSteps": [
-       "Azure Login",
-       "Create a Azure VM Instance with target Disk Volumes",
-       "Run Azure VM Disk Loss experiment in serial & parallel mode",
-       "Delete the VM Instance and target Disk Volumes"
-      ],
-      "firstFailedStep": "Azure Login",
-      "name": "Azure_VM_Disk_Loss",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338/job/158097461786"
-     },
-     {
-      "conclusion": "failure",
-      "durationSec": 292,
-      "failedSteps": [
-       "Azure Login",
-       "Create target Azure VM Instances",
-       "Run Azure VM Instance Stop experiment in serial & parallel mode",
-       "Delete target Azure VM Instances"
-      ],
-      "firstFailedStep": "Azure Login",
-      "name": "Azure_VM_Instance_Stop",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338/job/158097462336"
-     }
-    ],
+    "jobs": [],
     "name": "Azure",
     "note": "Needs Azure credentials",
     "required": false,
-    "resultsSource": "junit",
-    "runId": 51187418338,
-    "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338",
-    "startedAt": "2026-12-22T22:32:56Z",
-    "status": "failed",
+    "resultsSource": "none",
+    "runId": null,
+    "runUrl": null,
+    "startedAt": null,
+    "status": "not_run",
     "suite": "bdd",
-    "trigger": "schedule"
+    "trigger": null
    },
    {
     "category": "gcp",
     "counts": {
-     "error": 1,
-     "failed": 2,
+     "error": 0,
+     "failed": 0,
      "passed": 0,
-     "skipped": 1
+     "skipped": 0
     },
-    "durationSec": 300,
-    "failureKind": "tests",
+    "durationSec": null,
+    "failureKind": null,
     "id": "gcp",
-    "jobs": [
-     {
-      "conclusion": "failure",
-      "durationSec": 294,
-      "failedSteps": [
-       "Create target GCP VM Instances",
-       "Run GCP VM Instance Stop experiment in serial & parallel mode",
-       "Delete target GCP VM Instances"
-      ],
-      "firstFailedStep": "Create target GCP VM Instances",
-      "name": "GCP_VM_Instance_Stop",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831/job/158097504546"
-     },
-     {
-      "conclusion": "skipped",
-      "durationSec": 0,
-      "failedSteps": [],
-      "firstFailedStep": null,
-      "name": "GCP_VM_Disk_Loss",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831/job/158100835978"
-     }
-    ],
+    "jobs": [],
     "name": "GCP",
     "note": "Needs GCP credentials",
     "required": false,
-    "resultsSource": "junit",
-    "runId": 51187430831,
-    "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831",
-    "startedAt": "2026-12-22T22:33:00Z",
-    "status": "failed",
+    "resultsSource": "none",
+    "runId": null,
+    "runUrl": null,
+    "startedAt": null,
+    "status": "not_run",
     "suite": "bdd",
-    "trigger": "schedule"
+    "trigger": null
    },
    {
     "category": "vmware",
@@ -319,63 +247,25 @@
    {
     "category": "m-agent",
     "counts": {
-     "error": 2,
+     "error": 0,
      "failed": 0,
      "passed": 0,
-     "skipped": 2
+     "skipped": 0
     },
-    "durationSec": 39,
-    "failureKind": "infrastructure",
+    "durationSec": null,
+    "failureKind": null,
     "id": "m-agent",
-    "jobs": [
-     {
-      "conclusion": "failure",
-      "durationSec": 14,
-      "failedSteps": [
-       "Create a GCP VM Instance to Setup m-agent and Target Resources",
-       "Get Agent Endpoint and Auth Token"
-      ],
-      "firstFailedStep": "Create a GCP VM Instance to Setup m-agent and Target Resources",
-      "name": "Setup_m-agent",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329/job/158095918742"
-     },
-     {
-      "conclusion": "failure",
-      "durationSec": 12,
-      "failedSteps": [
-       "Delete GCP VM Instance"
-      ],
-      "firstFailedStep": "Delete GCP VM Instance",
-      "name": "Delete_VM",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329/job/158096140914"
-     },
-     {
-      "conclusion": "skipped",
-      "durationSec": 0,
-      "failedSteps": [],
-      "firstFailedStep": null,
-      "name": "Process_Kill_Parallel_Test",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329/job/158096142283"
-     },
-     {
-      "conclusion": "skipped",
-      "durationSec": 0,
-      "failedSteps": [],
-      "firstFailedStep": null,
-      "name": "Process_Kill_Serial_Test",
-      "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329/job/158096143529"
-     }
-    ],
+    "jobs": [],
     "name": "m-agent",
     "note": "Needs GCP credentials",
     "required": false,
-    "resultsSource": "jobs",
-    "runId": 51186969329,
-    "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329",
-    "startedAt": "2026-12-22T22:30:37Z",
-    "status": "failed",
+    "resultsSource": "none",
+    "runId": null,
+    "runUrl": null,
+    "startedAt": null,
+    "status": "not_run",
     "suite": "bdd",
-    "trigger": "schedule"
+    "trigger": null
    }
   ]
  },
@@ -983,13 +873,7 @@
    "vm-poweroff",
    "with-appinfo"
   ],
-  "executed": [
-   "disk-loss",
-   "ec2-terminate-by-id",
-   "ec2-terminate-by-tag",
-   "gcp-vm-instance-stop",
-   "instance-stop"
-  ],
+  "executed": [],
   "executedPercent": 0.0,
   "notScheduled": [
    "auxiliary-app",
@@ -1068,136 +952,19 @@
    "with-appinfo"
   ]
  },
- "generatedAt": "2026-12-23T08:35:07Z",
+ "generatedAt": "2026-12-23T21:35:09Z",
  "metrics": {
-  "buildsConsidered": 58,
+  "buildsConsidered": 59,
   "durationChange": {
-   "latestSec": 4420,
-   "percent": 1.4,
-   "previousSec": 4361
+   "latestSec": 211,
+   "percent": -95.2,
+   "previousSec": 4420
   },
   "flakyTests": [],
-  "longestTests": [
-   {
-    "durationSec": 539,
-    "id": "bdd/aws/job:AWS_EC2_Test",
-    "name": "job: AWS_EC2_Test",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 294,
-    "id": "bdd/gcp/job:GCP_VM_Instance_Stop",
-    "name": "job: GCP_VM_Instance_Stop",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 100.07,
-    "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in parallel",
-    "name": "BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in parallel",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 100.068,
-    "id": "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in parallel",
-    "name": "BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in parallel",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 100.064,
-    "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel",
-    "name": "BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 100.063,
-    "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in serial mode",
-    "name": "BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in serial mode",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 100.06,
-    "id": "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in serial mode",
-    "name": "BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in serial mode",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 100.06,
-    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel",
-    "name": "BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 100.06,
-    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial",
-    "name": "BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial",
-    "suite": "bdd"
-   },
-   {
-    "durationSec": 100.059,
-    "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial",
-    "name": "BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial",
-    "suite": "bdd"
-   }
-  ],
+  "longestTests": [],
   "newlyFailing": [],
   "recovered": [],
   "recurringFailures": [
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/aws/job:AWS_EC2_Test"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss experiment Should check for the azure disk loss in serial"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in parallel"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in serial mode"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in parallel"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in serial mode"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/gcp/job:GCP_VM_Instance_Stop"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/m-agent/job:Delete_VM"
-   },
-   {
-    "consecutiveBuilds": 14,
-    "id": "bdd/m-agent/job:Setup_m-agent"
-   },
    {
     "consecutiveBuilds": 14,
     "id": "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test"
@@ -1239,7 +1006,63 @@
     "id": "frontend/UI/login/An uncaught error was detected outside of a test"
    },
    {
-    "consecutiveBuilds": 2,
+    "consecutiveBuilds": 13,
+    "id": "bdd/aws/job:AWS_EC2_Test"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss experiment Should check for the azure disk loss in serial"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in parallel"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in serial mode"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in parallel"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in serial mode"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/gcp/job:GCP_VM_Instance_Stop"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/m-agent/job:Delete_VM"
+   },
+   {
+    "consecutiveBuilds": 13,
+    "id": "bdd/m-agent/job:Setup_m-agent"
+   },
+   {
+    "consecutiveBuilds": 3,
     "id": "frontend/REST APIs/chaosexperiments/An uncaught error was detected outside of a test"
    }
   ]
@@ -1247,62 +1070,6 @@
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1,
  "tests": [
-  {
-   "durationSec": 0.0,
-   "group": "UI/chaosinfra",
-   "id": "frontend/UI/chaosinfra/An uncaught error was detected outside of a test",
-   "job": null,
-   "kind": "test",
-   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
-   "name": "An uncaught error was detected outside of a test",
-   "source": "junit",
-   "status": "failed",
-   "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
-   "workflow": "chaoscenter"
-  },
-  {
-   "durationSec": 0.0,
-   "group": "UI/Usermanagment",
-   "id": "frontend/UI/Usermanagment/An uncaught error was detected outside of a test",
-   "job": null,
-   "kind": "test",
-   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
-   "name": "An uncaught error was detected outside of a test",
-   "source": "junit",
-   "status": "failed",
-   "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
-   "workflow": "chaoscenter"
-  },
-  {
-   "durationSec": 0.0,
-   "group": "REST APIs/chaoshub",
-   "id": "frontend/REST APIs/chaoshub/An uncaught error was detected outside of a test",
-   "job": null,
-   "kind": "test",
-   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
-   "name": "An uncaught error was detected outside of a test",
-   "source": "junit",
-   "status": "failed",
-   "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
-   "workflow": "chaoscenter"
-  },
-  {
-   "durationSec": 0.0,
-   "group": "REST APIs/chaosProbes",
-   "id": "frontend/REST APIs/chaosProbes/An uncaught error was detected outside of a test",
-   "job": null,
-   "kind": "test",
-   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
-   "name": "An uncaught error was detected outside of a test",
-   "source": "junit",
-   "status": "failed",
-   "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
-   "workflow": "chaoscenter"
-  },
   {
    "durationSec": 0.0,
    "group": "REST APIs/chaosexperiments",
@@ -1314,7 +1081,7 @@
    "source": "junit",
    "status": "failed",
    "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
    "workflow": "chaoscenter"
   },
   {
@@ -1328,49 +1095,7 @@
    "source": "junit",
    "status": "failed",
    "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
-   "workflow": "chaoscenter"
-  },
-  {
-   "durationSec": 0.0,
-   "group": "REST APIs/chaosinfra",
-   "id": "frontend/REST APIs/chaosinfra/An uncaught error was detected outside of a test",
-   "job": null,
-   "kind": "test",
-   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
-   "name": "An uncaught error was detected outside of a test",
-   "source": "junit",
-   "status": "failed",
-   "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
-   "workflow": "chaoscenter"
-  },
-  {
-   "durationSec": 0.0,
-   "group": "UI/chaoshub",
-   "id": "frontend/UI/chaoshub/An uncaught error was detected outside of a test",
-   "job": null,
-   "kind": "test",
-   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
-   "name": "An uncaught error was detected outside of a test",
-   "source": "junit",
-   "status": "failed",
-   "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
-   "workflow": "chaoscenter"
-  },
-  {
-   "durationSec": 0.0,
-   "group": "REST APIs/UserManagment",
-   "id": "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test",
-   "job": null,
-   "kind": "test",
-   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
-   "name": "An uncaught error was detected outside of a test",
-   "source": "junit",
-   "status": "failed",
-   "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
    "workflow": "chaoscenter"
   },
   {
@@ -1384,7 +1109,7 @@
    "source": "junit",
    "status": "failed",
    "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
    "workflow": "chaoscenter"
   },
   {
@@ -1398,344 +1123,106 @@
    "source": "junit",
    "status": "failed",
    "suite": "frontend",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51175070269",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
    "workflow": "chaoscenter"
   },
   {
-   "durationSec": 100.068,
-   "group": "ec2-terminate-by-id",
-   "id": "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in parallel",
-   "job": "AWS_EC2_Test",
+   "durationSec": 0.0,
+   "group": "UI/chaoshub",
+   "id": "frontend/UI/chaoshub/An uncaught error was detected outside of a test",
+   "job": null,
    "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/aws/ec2-terminate-by-id_test.go:28\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc0004e4dc8>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x1215167, 0x121522f, 0x1259736,…",
-   "name": "BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in parallel",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
    "source": "junit",
    "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643",
-   "workflow": "aws"
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
+   "workflow": "chaoscenter"
   },
   {
-   "durationSec": 100.06,
-   "group": "ec2-terminate-by-id",
-   "id": "bdd/ec2-terminate-by-id/BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in serial mode",
-   "job": "AWS_EC2_Test",
+   "durationSec": 0.0,
+   "group": "UI/chaosinfra",
+   "id": "frontend/UI/chaosinfra/An uncaught error was detected outside of a test",
+   "job": null,
    "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/aws/ec2-terminate-by-id_test.go:91\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc0004e4798>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x1215167, 0x121522f, 0x125a691,…",
-   "name": "BDD of ec2-terminate-by-id experiment Check for ec2-terminate-by-id experiment Should check for the ec2 terminate by id in serial mode",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
    "source": "junit",
    "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643",
-   "workflow": "aws"
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
+   "workflow": "chaoscenter"
   },
   {
-   "durationSec": 100.07,
-   "group": "ec2-terminate-by-tag",
-   "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in parallel",
-   "job": "AWS_EC2_Test",
+   "durationSec": 0.0,
+   "group": "REST APIs/UserManagment",
+   "id": "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test",
+   "job": null,
    "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/aws/ec2-terminate-by-tag_test.go:27\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc00014c9f0>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x1215167, 0x121522f, 0x12596b6…",
-   "name": "BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in parallel",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
    "source": "junit",
    "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643",
-   "workflow": "aws"
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
+   "workflow": "chaoscenter"
   },
   {
-   "durationSec": 100.063,
-   "group": "ec2-terminate-by-tag",
-   "id": "bdd/ec2-terminate-by-tag/BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in serial mode",
-   "job": "AWS_EC2_Test",
+   "durationSec": 0.0,
+   "group": "REST APIs/chaosProbes",
+   "id": "frontend/REST APIs/chaosProbes/An uncaught error was detected outside of a test",
+   "job": null,
    "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/aws/ec2-terminate-by-tag_test.go:89\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc00014c768>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x1215167, 0x121522f, 0x125a531…",
-   "name": "BDD of ec2-terminate-by-tag experiment Check for ec2-terminate-by-tag experiment Should check for the ec2 terminate by tag in serial mode",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
    "source": "junit",
    "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643",
-   "workflow": "aws"
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
+   "workflow": "chaoscenter"
   },
   {
-   "durationSec": 5.346,
-   "group": "install-litmus",
-   "id": "bdd/install-litmus/BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus@AWS_EC2_Test",
-   "job": "AWS_EC2_Test",
-   "kind": "setup",
-   "message": "",
-   "name": "BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus",
-   "source": "junit",
-   "status": "passed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643",
-   "workflow": "aws"
-  },
-  {
-   "durationSec": 10.88,
-   "group": "litmus-cleanup",
-   "id": "bdd/litmus-cleanup/BDD of litmus cleanup Check for the litmus components Should check for deletion of Litmus@AWS_EC2_Test",
-   "job": "AWS_EC2_Test",
-   "kind": "setup",
-   "message": "",
-   "name": "BDD of litmus cleanup Check for the litmus components Should check for deletion of Litmus",
-   "source": "junit",
-   "status": "passed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643",
-   "workflow": "aws"
-  },
-  {
-   "durationSec": 539,
-   "group": "aws",
-   "id": "bdd/aws/job:AWS_EC2_Test",
-   "job": "AWS_EC2_Test",
-   "kind": "job",
-   "message": "Job failed at step 'Configure AWS Credentials'",
-   "name": "job: AWS_EC2_Test",
-   "source": "job",
-   "status": "error",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643/job/158099403831",
-   "workflow": "aws"
-  },
-  {
-   "durationSec": 0,
-   "group": "aws",
-   "id": "bdd/aws/job:AWS_EBS_Loss",
-   "job": "AWS_EBS_Loss",
-   "kind": "job",
-   "message": "Job skipped, its tests did not run",
-   "name": "job: AWS_EBS_Loss",
-   "source": "job",
-   "status": "skipped",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187987643/job/158105378808",
-   "workflow": "aws"
-  },
-  {
-   "durationSec": 100.054,
-   "group": "disk-loss",
-   "id": "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel",
-   "job": "Azure_VM_Disk_Loss",
+   "durationSec": 0.0,
+   "group": "REST APIs/chaosinfra",
+   "id": "frontend/REST APIs/chaosinfra/An uncaught error was detected outside of a test",
+   "job": null,
    "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/azure/disk-loss_test.go:24\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc000225420>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x1225f7d, 0x122602f, 0x124f0dc, 0x12070…",
-   "name": "BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
    "source": "junit",
    "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338",
-   "workflow": "azure"
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
+   "workflow": "chaoscenter"
   },
   {
-   "durationSec": 100.044,
-   "group": "disk-loss",
-   "id": "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss experiment Should check for the azure disk loss in serial",
-   "job": "Azure_VM_Disk_Loss",
+   "durationSec": 0.0,
+   "group": "REST APIs/chaoshub",
+   "id": "frontend/REST APIs/chaoshub/An uncaught error was detected outside of a test",
+   "job": null,
    "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/azure/disk-loss_test.go:86\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc000300120>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x1225f7d, 0x122602f, 0x12505c7, 0x12070…",
-   "name": "BDD of azure-disk-loss experiment Check for azure-disk-loss experiment Should check for the azure disk loss in serial",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
    "source": "junit",
    "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338",
-   "workflow": "azure"
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
+   "workflow": "chaoscenter"
   },
   {
-   "durationSec": 5.426,
-   "group": "install-litmus",
-   "id": "bdd/install-litmus/BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus@Azure_VM_Disk_Loss",
-   "job": "Azure_VM_Disk_Loss",
-   "kind": "setup",
-   "message": "",
-   "name": "BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus",
-   "source": "junit",
-   "status": "passed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338",
-   "workflow": "azure"
-  },
-  {
-   "durationSec": 5.552,
-   "group": "install-litmus",
-   "id": "bdd/install-litmus/BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus@Azure_VM_Instance_Stop",
-   "job": "Azure_VM_Instance_Stop",
-   "kind": "setup",
-   "message": "",
-   "name": "BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus",
-   "source": "junit",
-   "status": "passed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338",
-   "workflow": "azure"
-  },
-  {
-   "durationSec": 100.064,
-   "group": "instance-stop",
-   "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel",
-   "job": "Azure_VM_Instance_Stop",
+   "durationSec": 0.0,
+   "group": "UI/Usermanagment",
+   "id": "frontend/UI/Usermanagment/An uncaught error was detected outside of a test",
+   "job": null,
    "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/azure/instance-stop_test.go:24\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc00000f320>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x120f9a7, 0x120fa6f, 0x122d4b6, 0x1…",
-   "name": "BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
    "source": "junit",
    "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338",
-   "workflow": "azure"
-  },
-  {
-   "durationSec": 100.059,
-   "group": "instance-stop",
-   "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial",
-   "job": "Azure_VM_Instance_Stop",
-   "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/azure/instance-stop_test.go:86\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc0001104c8>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x120f9a7, 0x120fa6f, 0x122e411, 0x1…",
-   "name": "BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial",
-   "source": "junit",
-   "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187418338",
-   "workflow": "azure"
-  },
-  {
-   "durationSec": 100.06,
-   "group": "gcp-vm-instance-stop",
-   "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel",
-   "job": "GCP_VM_Instance_Stop",
-   "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/gcp/gcp-vm-instance-stop_test.go:25\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc000182630>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x120f9a7, 0x120fa6f, 0x122d4b6…",
-   "name": "BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel",
-   "source": "junit",
-   "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831",
-   "workflow": "gcp"
-  },
-  {
-   "durationSec": 100.06,
-   "group": "gcp-vm-instance-stop",
-   "id": "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial",
-   "job": "GCP_VM_Instance_Stop",
-   "kind": "test",
-   "message": "/home/runner/work/litmus-e2e/litmus-e2e/platform/gcp/gcp-vm-instance-stop_test.go:87\nOperator status check failed due to {chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \"chaos-operator-ce\" not found}\nExpected\n    <*errors.fundamental | 0xc000182b40>: {\n        msg: \"chaos-operator-ce fails to get in Running state, last observed state: failed to get the deployment default/chaos-operator-ce due to deployments.apps \\\"chaos-operator-ce\\\" not found\",\n        stack: [0x120f9a7, 0x120fa6f, 0x122e411…",
-   "name": "BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial",
-   "source": "junit",
-   "status": "failed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831",
-   "workflow": "gcp"
-  },
-  {
-   "durationSec": 5.314,
-   "group": "install-litmus",
-   "id": "bdd/install-litmus/BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus@GCP_VM_Instance_Stop",
-   "job": "GCP_VM_Instance_Stop",
-   "kind": "setup",
-   "message": "",
-   "name": "BDD of Litmus installation Check for the Litmus components Should check for creation of Litmus",
-   "source": "junit",
-   "status": "passed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831",
-   "workflow": "gcp"
-  },
-  {
-   "durationSec": 10.854,
-   "group": "litmus-cleanup",
-   "id": "bdd/litmus-cleanup/BDD of litmus cleanup Check for the litmus components Should check for deletion of Litmus@GCP_VM_Instance_Stop",
-   "job": "GCP_VM_Instance_Stop",
-   "kind": "setup",
-   "message": "",
-   "name": "BDD of litmus cleanup Check for the litmus components Should check for deletion of Litmus",
-   "source": "junit",
-   "status": "passed",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831",
-   "workflow": "gcp"
-  },
-  {
-   "durationSec": 294,
-   "group": "gcp",
-   "id": "bdd/gcp/job:GCP_VM_Instance_Stop",
-   "job": "GCP_VM_Instance_Stop",
-   "kind": "job",
-   "message": "Job failed at step 'Create target GCP VM Instances'",
-   "name": "job: GCP_VM_Instance_Stop",
-   "source": "job",
-   "status": "error",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831/job/158097504546",
-   "workflow": "gcp"
-  },
-  {
-   "durationSec": 0,
-   "group": "gcp",
-   "id": "bdd/gcp/job:GCP_VM_Disk_Loss",
-   "job": "GCP_VM_Disk_Loss",
-   "kind": "job",
-   "message": "Job skipped, its tests did not run",
-   "name": "job: GCP_VM_Disk_Loss",
-   "source": "job",
-   "status": "skipped",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51187430831/job/158100835978",
-   "workflow": "gcp"
-  },
-  {
-   "durationSec": 14,
-   "group": "m-agent",
-   "id": "bdd/m-agent/job:Setup_m-agent",
-   "job": "Setup_m-agent",
-   "kind": "job",
-   "message": "Job failed at step 'Create a GCP VM Instance to Setup m-agent and Target Resources'",
-   "name": "job: Setup_m-agent",
-   "source": "job",
-   "status": "error",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329/job/158095918742",
-   "workflow": "m-agent"
-  },
-  {
-   "durationSec": 12,
-   "group": "m-agent",
-   "id": "bdd/m-agent/job:Delete_VM",
-   "job": "Delete_VM",
-   "kind": "job",
-   "message": "Job failed at step 'Delete GCP VM Instance'",
-   "name": "job: Delete_VM",
-   "source": "job",
-   "status": "error",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329/job/158096140914",
-   "workflow": "m-agent"
-  },
-  {
-   "durationSec": 0,
-   "group": "m-agent",
-   "id": "bdd/m-agent/job:Process_Kill_Parallel_Test",
-   "job": "Process_Kill_Parallel_Test",
-   "kind": "job",
-   "message": "Job skipped, its tests did not run",
-   "name": "job: Process_Kill_Parallel_Test",
-   "source": "job",
-   "status": "skipped",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329/job/158096142283",
-   "workflow": "m-agent"
-  },
-  {
-   "durationSec": 0,
-   "group": "m-agent",
-   "id": "bdd/m-agent/job:Process_Kill_Serial_Test",
-   "job": "Process_Kill_Serial_Test",
-   "kind": "job",
-   "message": "Job skipped, its tests did not run",
-   "name": "job: Process_Kill_Serial_Test",
-   "source": "job",
-   "status": "skipped",
-   "suite": "bdd",
-   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51186969329/job/158096143529",
-   "workflow": "m-agent"
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/51442841514",
+   "workflow": "chaoscenter"
   }
  ]
 }
