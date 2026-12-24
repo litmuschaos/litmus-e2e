@@ -165,7 +165,7 @@
     "id": "aws",
     "jobs": [
      {
-      "conclusion": "queued",
+      "conclusion": "in_progress",
       "durationSec": null,
       "failedSteps": [],
       "firstFailedStep": null,
@@ -1051,7 +1051,7 @@
    "with-appinfo"
   ]
  },
- "generatedAt": "2026-12-24T22:37:53Z",
+ "generatedAt": "2026-12-24T22:39:13Z",
  "metrics": {
   "buildsConsidered": 60,
   "durationChange": {
