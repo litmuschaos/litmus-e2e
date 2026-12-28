@@ -167,8 +167,12 @@
      {
       "conclusion": "in_progress",
       "durationSec": null,
-      "failedSteps": [],
-      "firstFailedStep": null,
+      "failedSteps": [
+       "Configure AWS Credentials",
+       "Creating target EC2 instances",
+       "Get the target instance name"
+      ],
+      "firstFailedStep": "Configure AWS Credentials",
       "name": "AWS_EC2_Test",
       "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52400624173/job/162087830344"
      }
@@ -1051,7 +1055,7 @@
    "with-appinfo"
   ]
  },
- "generatedAt": "2026-12-28T22:37:41Z",
+ "generatedAt": "2026-12-28T22:38:46Z",
  "metrics": {
   "buildsConsidered": 64,
   "durationChange": {
