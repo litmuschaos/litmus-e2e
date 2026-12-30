@@ -170,7 +170,8 @@
       "failedSteps": [
        "Configure AWS Credentials",
        "Creating target EC2 instances",
-       "Get the target instance name"
+       "Get the target instance name",
+       "Run EC2 Terminate By ID experiment in serial & parallel mode"
       ],
       "firstFailedStep": "Configure AWS Credentials",
       "name": "AWS_EC2_Test",
@@ -1055,7 +1056,7 @@
    "with-appinfo"
   ]
  },
- "generatedAt": "2026-12-30T23:35:45Z",
+ "generatedAt": "2026-12-30T23:37:02Z",
  "metrics": {
   "buildsConsidered": 66,
   "durationChange": {
