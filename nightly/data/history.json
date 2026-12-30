@@ -12993,9 +12993,180 @@
      "status": "not_run"
     }
    }
+  },
+  {
+   "durationSec": 7193,
+   "id": "2026-12-30",
+   "results": {
+    "bdd/m-agent/job:Delete_VM": "e",
+    "bdd/m-agent/job:Process_Kill_Parallel_Test": "s",
+    "bdd/m-agent/job:Process_Kill_Serial_Test": "s",
+    "bdd/m-agent/job:Setup_m-agent": "e"
+   },
+   "startedAt": "2026-12-30T21:31:15Z",
+   "status": "incomplete",
+   "suites": {
+    "bdd": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passRate": null,
+      "passed": 0,
+      "skipped": 0,
+      "total": 0
+     },
+     "optionalCounts": {
+      "error": 2,
+      "failed": 0,
+      "passRate": 0.0,
+      "passed": 0,
+      "skipped": 2,
+      "total": 4
+     },
+     "status": "incomplete"
+    },
+    "frontend": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passRate": null,
+      "passed": 0,
+      "skipped": 0,
+      "total": 0
+     },
+     "optionalCounts": {
+      "error": 0,
+      "failed": 0,
+      "passRate": null,
+      "passed": 0,
+      "skipped": 0,
+      "total": 0
+     },
+     "status": "incomplete"
+    }
+   },
+   "workflows": {
+    "aws": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0
+     },
+     "durationSec": null,
+     "failureKind": null,
+     "runId": 52854224335,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52854224335",
+     "status": "in_progress"
+    },
+    "azure": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0
+     },
+     "durationSec": null,
+     "failureKind": null,
+     "runId": 52853791432,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52853791432",
+     "status": "in_progress"
+    },
+    "chaoscenter": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0
+     },
+     "durationSec": null,
+     "failureKind": null,
+     "runId": 52844071383,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+     "status": "in_progress"
+    },
+    "component": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0
+     },
+     "durationSec": null,
+     "failureKind": null,
+     "runId": null,
+     "runUrl": null,
+     "status": "not_run"
+    },
+    "gcp": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0
+     },
+     "durationSec": null,
+     "failureKind": null,
+     "runId": 52853780776,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52853780776",
+     "status": "in_progress"
+    },
+    "m-agent": {
+     "counts": {
+      "error": 2,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 2
+     },
+     "durationSec": 3624,
+     "failureKind": "infrastructure",
+     "runId": 52853491994,
+     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52853491994",
+     "status": "failed"
+    },
+    "node-level": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0
+     },
+     "durationSec": null,
+     "failureKind": null,
+     "runId": null,
+     "runUrl": null,
+     "status": "not_run"
+    },
+    "pod-level": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0
+     },
+     "durationSec": null,
+     "failureKind": null,
+     "runId": null,
+     "runUrl": null,
+     "status": "not_run"
+    },
+    "vmware": {
+     "counts": {
+      "error": 0,
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0
+     },
+     "durationSec": null,
+     "failureKind": null,
+     "runId": null,
+     "runUrl": null,
+     "status": "not_run"
+    }
+   }
   }
  ],
- "generatedAt": "2026-12-30T08:34:52Z",
+ "generatedAt": "2026-12-30T23:31:22Z",
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1
 }
