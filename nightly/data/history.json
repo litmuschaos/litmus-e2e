@@ -12995,16 +12995,27 @@
    }
   },
   {
-   "durationSec": 7193,
+   "durationSec": 7359,
    "id": "2026-12-30",
    "results": {
     "bdd/m-agent/job:Delete_VM": "e",
     "bdd/m-agent/job:Process_Kill_Parallel_Test": "s",
     "bdd/m-agent/job:Process_Kill_Serial_Test": "s",
-    "bdd/m-agent/job:Setup_m-agent": "e"
+    "bdd/m-agent/job:Setup_m-agent": "e",
+    "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test": "f",
+    "frontend/REST APIs/chaosProbes/An uncaught error was detected outside of a test": "f",
+    "frontend/REST APIs/chaosexperiments/An uncaught error was detected outside of a test": "f",
+    "frontend/REST APIs/chaoshub/An uncaught error was detected outside of a test": "f",
+    "frontend/REST APIs/chaosinfra/An uncaught error was detected outside of a test": "f",
+    "frontend/REST APIs/login/An uncaught error was detected outside of a test": "f",
+    "frontend/UI/Usermanagment/An uncaught error was detected outside of a test": "f",
+    "frontend/UI/chaoshub/An uncaught error was detected outside of a test": "f",
+    "frontend/UI/chaosinfra/An uncaught error was detected outside of a test": "f",
+    "frontend/UI/chaosprobes/An uncaught error was detected outside of a test": "f",
+    "frontend/UI/login/An uncaught error was detected outside of a test": "f"
    },
    "startedAt": "2026-12-30T21:31:15Z",
-   "status": "incomplete",
+   "status": "failed",
    "suites": {
     "bdd": {
      "counts": {
@@ -13028,11 +13039,11 @@
     "frontend": {
      "counts": {
       "error": 0,
-      "failed": 0,
-      "passRate": null,
+      "failed": 11,
+      "passRate": 0.0,
       "passed": 0,
       "skipped": 0,
-      "total": 0
+      "total": 11
      },
      "optionalCounts": {
       "error": 0,
@@ -13042,7 +13053,7 @@
       "skipped": 0,
       "total": 0
      },
-     "status": "incomplete"
+     "status": "failed"
     }
    },
    "workflows": {
@@ -13075,15 +13086,15 @@
     "chaoscenter": {
      "counts": {
       "error": 0,
-      "failed": 0,
+      "failed": 11,
       "passed": 0,
       "skipped": 0
      },
-     "durationSec": null,
-     "failureKind": null,
+     "durationSec": 7359,
+     "failureKind": "tests",
      "runId": 52844071383,
      "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
-     "status": "in_progress"
+     "status": "failed"
     },
     "component": {
      "counts": {
@@ -13166,7 +13177,7 @@
    }
   }
  ],
- "generatedAt": "2026-12-30T23:31:22Z",
+ "generatedAt": "2026-12-30T23:34:02Z",
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1
 }

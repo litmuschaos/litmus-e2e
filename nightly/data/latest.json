@@ -1,13 +1,13 @@
 {
  "build": {
   "ageHours": 2.0,
-  "durationSec": 7193,
-  "finishedAt": "2026-12-30T23:31:08Z",
+  "durationSec": 7359,
+  "finishedAt": "2026-12-30T23:33:54Z",
   "id": "2026-12-30",
   "sha": "173c207775adbca059d647aa32e74312d7b211e5",
   "stale": false,
   "startedAt": "2026-12-30T21:31:15Z",
-  "status": "incomplete",
+  "status": "failed",
   "suites": {
    "bdd": {
     "counts": {
@@ -31,11 +31,11 @@
    "frontend": {
     "counts": {
      "error": 0,
-     "failed": 0,
-     "passRate": null,
+     "failed": 11,
+     "passRate": 0.0,
      "passed": 0,
      "skipped": 0,
-     "total": 0
+     "total": 11
     },
     "optionalCounts": {
      "error": 0,
@@ -45,7 +45,7 @@
      "skipped": 0,
      "total": 0
     },
-    "status": "incomplete"
+    "status": "failed"
    }
   },
   "workflows": [
@@ -122,19 +122,21 @@
     "category": "chaoscenter",
     "counts": {
      "error": 0,
-     "failed": 0,
+     "failed": 11,
      "passed": 0,
      "skipped": 0
     },
-    "durationSec": null,
-    "failureKind": null,
+    "durationSec": 7359,
+    "failureKind": "tests",
     "id": "chaoscenter",
     "jobs": [
      {
-      "conclusion": "in_progress",
-      "durationSec": null,
-      "failedSteps": [],
-      "firstFailedStep": null,
+      "conclusion": "failure",
+      "durationSec": 200,
+      "failedSteps": [
+       "Cypress run with env"
+      ],
+      "firstFailedStep": "Cypress run with env",
       "name": "frontend / run-litmus",
       "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383/job/163584780900"
      }
@@ -142,11 +144,11 @@
     "name": "ChaosCenter",
     "note": null,
     "required": true,
-    "resultsSource": "jobs",
+    "resultsSource": "junit",
     "runId": 52844071383,
     "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
     "startedAt": "2026-12-30T21:31:15Z",
-    "status": "in_progress",
+    "status": "failed",
     "suite": "frontend",
     "trigger": "schedule"
    },
@@ -165,8 +167,12 @@
      {
       "conclusion": "in_progress",
       "durationSec": null,
-      "failedSteps": [],
-      "firstFailedStep": null,
+      "failedSteps": [
+       "Configure AWS Credentials",
+       "Creating target EC2 instances",
+       "Get the target instance name"
+      ],
+      "firstFailedStep": "Configure AWS Credentials",
       "name": "AWS_EC2_Test",
       "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52854224335/job/163619237144"
      }
@@ -1031,12 +1037,12 @@
    "with-appinfo"
   ]
  },
- "generatedAt": "2026-12-30T23:31:22Z",
+ "generatedAt": "2026-12-30T23:34:02Z",
  "metrics": {
   "buildsConsidered": 66,
   "durationChange": {
-   "latestSec": 7193,
-   "percent": 62.0,
+   "latestSec": 7359,
+   "percent": 65.8,
    "previousSec": 4439
   },
   "flakyTests": [],
@@ -1076,6 +1082,46 @@
    {
     "consecutiveBuilds": 14,
     "id": "bdd/m-agent/job:Setup_m-agent"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/REST APIs/chaosProbes/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/REST APIs/chaoshub/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/REST APIs/chaosinfra/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/REST APIs/login/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/UI/Usermanagment/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/UI/chaoshub/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/UI/chaosinfra/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/UI/chaosprobes/An uncaught error was detected outside of a test"
+   },
+   {
+    "consecutiveBuilds": 14,
+    "id": "frontend/UI/login/An uncaught error was detected outside of a test"
    },
    {
     "consecutiveBuilds": 13,
@@ -1126,47 +1172,7 @@
     "id": "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel"
    },
    {
-    "consecutiveBuilds": 13,
-    "id": "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/REST APIs/chaosProbes/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/REST APIs/chaoshub/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/REST APIs/chaosinfra/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/REST APIs/login/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/UI/Usermanagment/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/UI/chaoshub/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/UI/chaosinfra/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/UI/chaosprobes/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 13,
-    "id": "frontend/UI/login/An uncaught error was detected outside of a test"
-   },
-   {
-    "consecutiveBuilds": 9,
+    "consecutiveBuilds": 10,
     "id": "frontend/REST APIs/chaosexperiments/An uncaught error was detected outside of a test"
    }
   ]
@@ -1174,6 +1180,160 @@
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1,
  "tests": [
+  {
+   "durationSec": 0.0,
+   "group": "REST APIs/chaoshub",
+   "id": "frontend/REST APIs/chaoshub/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "REST APIs/chaosexperiments",
+   "id": "frontend/REST APIs/chaosexperiments/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "UI/chaosinfra",
+   "id": "frontend/UI/chaosinfra/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "REST APIs/login",
+   "id": "frontend/REST APIs/login/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "UI/chaoshub",
+   "id": "frontend/UI/chaoshub/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "REST APIs/chaosinfra",
+   "id": "frontend/REST APIs/chaosinfra/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "UI/Usermanagment",
+   "id": "frontend/UI/Usermanagment/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "REST APIs/chaosProbes",
+   "id": "frontend/REST APIs/chaosProbes/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "UI/login",
+   "id": "frontend/UI/login/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "UI/chaosprobes",
+   "id": "frontend/UI/chaosprobes/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
+  {
+   "durationSec": 0.0,
+   "group": "REST APIs/UserManagment",
+   "id": "frontend/REST APIs/UserManagment/An uncaught error was detected outside of a test",
+   "job": null,
+   "kind": "test",
+   "message": "CypressError: The following error originated from your test code, not from Cypress.\n  > `Cypress.env()` was removed in Cypress version 16.0.0. Please update to use `Cypress.expose()` for non-sensitive values, or `cy.env()` for sensitive values.\nThe key being accessed was: `LOCALSTORAGE_NODE_EVENTS_INSTALLED`\nThis call may come from a plugin. Update the plugin to a version that supports Cypress 16.\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\nCypress could not associate this error to any specific test.\nWe dynamically generate…",
+   "name": "An uncaught error was detected outside of a test",
+   "source": "junit",
+   "status": "failed",
+   "suite": "frontend",
+   "url": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52844071383",
+   "workflow": "chaoscenter"
+  },
   {
    "durationSec": 15,
    "group": "m-agent",
