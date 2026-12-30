@@ -12995,9 +12995,17 @@
    }
   },
   {
-   "durationSec": 7359,
+   "durationSec": 7474,
    "id": "2026-12-30",
    "results": {
+    "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss experiment Should check for the azure disk loss in serial": "f",
+    "bdd/disk-loss/BDD of azure-disk-loss experiment Check for azure-disk-loss in parallel mode experiment Should check for the  azure disk loss in parallel": "f",
+    "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in parallel": "f",
+    "bdd/gcp-vm-instance-stop/BDD of gcp-vm-instance-stop experiment Check for gcp-vm-instance-stop experiment Should check for the gcp vm instance stop in serial": "f",
+    "bdd/gcp/job:GCP_VM_Disk_Loss": "s",
+    "bdd/gcp/job:GCP_VM_Instance_Stop": "e",
+    "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop experiment Should check for the azure instance stop in serial": "f",
+    "bdd/instance-stop/BDD of azure-instance-stop experiment Check for azure-instance-stop in parallel mode experiment Should check for the azure instance stop in parallel": "f",
     "bdd/m-agent/job:Delete_VM": "e",
     "bdd/m-agent/job:Process_Kill_Parallel_Test": "s",
     "bdd/m-agent/job:Process_Kill_Serial_Test": "s",
@@ -13027,12 +13035,12 @@
       "total": 0
      },
      "optionalCounts": {
-      "error": 2,
-      "failed": 0,
+      "error": 3,
+      "failed": 6,
       "passRate": 0.0,
       "passed": 0,
-      "skipped": 2,
-      "total": 4
+      "skipped": 3,
+      "total": 12
      },
      "status": "incomplete"
     },
@@ -13073,15 +13081,15 @@
     "azure": {
      "counts": {
       "error": 0,
-      "failed": 0,
+      "failed": 4,
       "passed": 0,
       "skipped": 0
      },
-     "durationSec": null,
-     "failureKind": null,
+     "durationSec": 3777,
+     "failureKind": "tests",
      "runId": 52853791432,
      "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52853791432",
-     "status": "in_progress"
+     "status": "failed"
     },
     "chaoscenter": {
      "counts": {
@@ -13111,16 +13119,16 @@
     },
     "gcp": {
      "counts": {
-      "error": 0,
-      "failed": 0,
+      "error": 1,
+      "failed": 2,
       "passed": 0,
-      "skipped": 0
+      "skipped": 1
      },
-     "durationSec": null,
-     "failureKind": null,
+     "durationSec": 3796,
+     "failureKind": "tests",
      "runId": 52853780776,
      "runUrl": "https://github.com/litmuschaos/litmus-e2e/actions/runs/52853780776",
-     "status": "in_progress"
+     "status": "failed"
     },
     "m-agent": {
      "counts": {
@@ -13177,7 +13185,7 @@
    }
   }
  ],
- "generatedAt": "2026-12-30T23:34:02Z",
+ "generatedAt": "2026-12-30T23:35:45Z",
  "repository": "litmuschaos/litmus-e2e",
  "schemaVersion": 1
 }
